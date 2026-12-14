@@ -8,7 +8,7 @@ description = "Audits a DNS zone against modern web security standards"
 clap = { version = "4.6.7", features = ["derive"] }
 domain = { version = "0.12.3", default-features = false, features = ["zonefile", "resolv"] }
 futures = { version = "0.3.34", default-features = false, features = ["std"] }
-jiff = "0.2.40"
+jiff = "1.1.1"
 reqwest = { version = "0.13.5", default-features = false, features = ["rustls", "http2"] }
 rustls = { version = "0.23", default-features = false, features = ["aws_lc_rs", "std", "tls12"] }
 tokio = { version = "1.54.1", features = ["rt", "macros", "net", "time"] }
