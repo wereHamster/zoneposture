@@ -24,6 +24,14 @@
             rust-analyzer
           ];
         };
+
+        workflow = pkgs.mkShell {
+          nativeBuildInputs = with pkgs; [
+            rustc
+            cargo
+            rustfmt
+          ];
+        };
       });
     };
 }
